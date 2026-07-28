@@ -1,1 +1,1 @@
-# e-ink_lib_waveshare
+# SimpleEPD: Library for E-Ink displays
